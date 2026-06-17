@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background: radial-gradient(#1b2030 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+}
+.clock-card {
+  position: relative;
+  background: linear-gradient(#334790);
+  border-radius: 18px;
+  padding: 48px 64px;
+  text-align: center;
+}
+
+.time {
+  font-weight: 500;
+  font-size: clamp(48px, 9vw, 84px);
+  letter-spacing: 2px;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+}
+.segment {
+  min-width: 1.1ch;
+  text-align: center;
+}
+.colon {
+  color: var(--brass);
+  animation: pulse 1s steps(2, start) infinite;
+  padding: 0 2px;
+}
+
